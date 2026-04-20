@@ -3,6 +3,9 @@ import CredentialsProvider from 'next-auth/providers/credentials';
 import { prisma } from '@/lib/prisma';
 import bcrypt from 'bcrypt';
 
+console.log('Auth route loaded');
+
+
 export const authOptions = {
   providers: [
     CredentialsProvider({
@@ -12,7 +15,9 @@ export const authOptions = {
         password: { label: 'Password', type: 'password' },
       },
       async authorize(credentials) {
+        console.log('Authorization attempt with:', credentials?.email);
         if (!credentials?.email || !credentials?.password) {
+          console.log('Missing credentials');
           return null;
         }
 
@@ -20,11 +25,14 @@ export const authOptions = {
           where: { email: credentials.email },
         });
 
+        console.log('Found user:', user);
         if (!user) {
+          console.log('User not found');
           return null;
         }
 
         const isPasswordValid = await bcrypt.compare(credentials.password, user.password);
+        console.log('Password valid:', isPasswordValid);
 
         if (!isPasswordValid) {
           return null;

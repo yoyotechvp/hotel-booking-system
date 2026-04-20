@@ -1,0 +1,1 @@
+INSERT INTO user (id, email, password, name, createdAt, updatedAt) VALUES ('user2', 'test2@example.com', '$2b$10$Xy8J2dg2qlD.zbOTQ1EgU.40oSAUAA3I1o7wSAUbPTtKHv.hccoFG', 'Test User 2', datetime('now'), datetime('now'));
