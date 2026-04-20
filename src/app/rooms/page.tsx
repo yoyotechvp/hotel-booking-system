@@ -12,8 +12,9 @@ interface Room {
   imageUrl: string;
 }
 
-export default async function RoomsPage({ searchParams }: { searchParams: { checkIn?: string; checkOut?: string } }) {
-  const { checkIn, checkOut } = searchParams;
+export default async function RoomsPage({ searchParams }: { searchParams: Promise<{ checkIn?: string; checkOut?: string }> }) {
+  const params = await searchParams;
+  const { checkIn, checkOut } = params;
   
   // 获取所有房间
   const rooms = await prisma.room.findMany();
