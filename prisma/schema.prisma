@@ -20,6 +20,8 @@ model User {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
   bookings  Booking[]
+
+  @@map("user")
 }
 
 model Hotel {
@@ -30,6 +32,8 @@ model Hotel {
   rooms       Room[]
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
+
+  @@map("hotel")
 }
 
 model Room {
@@ -47,6 +51,8 @@ model Room {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
   bookings    Booking[]
+
+  @@map("room")
 }
 
 model Booking {
@@ -60,4 +66,6 @@ model Booking {
   status    String   @default("confirmed")
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  @@map("booking")
 }
