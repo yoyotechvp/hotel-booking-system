@@ -1,0 +1,22 @@
+-- 插入测试用户
+INSERT INTO User (id, email, password, name) VALUES
+('user1', 'test@example.com', '$2b$10$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjPGga31lW', 'Test User');
+
+-- 插入酒店
+INSERT INTO Hotel (id, name, address, description) VALUES
+('hotel1', 'Grand Hotel', '123 Main Street, City Center', 'A luxurious hotel with modern amenities and excellent service.');
+
+-- 插入房间
+INSERT INTO Room (id, hotelId, roomNumber, floor, type, price, capacity, amenities, description, imageUrl) VALUES
+('room1', 'hotel1', '101', 1, 'Single', 100.0, 1, 'Wi-Fi, TV, Air Conditioning, Mini Bar', 'Comfortable single room with all basic amenities', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20single%20hotel%20room%20with%20comfortable%20bed%20and%20minimalist%20design&image_size=landscape_4_3'),
+('room2', 'hotel1', '102', 1, 'Double', 150.0, 2, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk', 'Spacious double room with comfortable beds', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spacious%20double%20hotel%20room%20with%20two%20beds%20and%20modern%20furniture&image_size=landscape_4_3'),
+('room3', 'hotel1', '103', 1, 'Suite', 250.0, 4, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk, Living Area', 'Luxurious suite with separate living area', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxurious%20hotel%20suite%20with%20separate%20living%20area%20and%20bedroom&image_size=landscape_4_3'),
+('room4', 'hotel1', '104', 1, 'Single', 100.0, 1, 'Wi-Fi, TV, Air Conditioning, Mini Bar', 'Comfortable single room with all basic amenities', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20single%20hotel%20room%20with%20comfortable%20bed%20and%20minimalist%20design&image_size=landscape_4_3'),
+('room5', 'hotel1', '201', 2, 'Double', 150.0, 2, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk', 'Spacious double room with comfortable beds', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spacious%20double%20hotel%20room%20with%20two%20beds%20and%20modern%20furniture&image_size=landscape_4_3'),
+('room6', 'hotel1', '202', 2, 'Suite', 250.0, 4, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk, Living Area', 'Luxurious suite with separate living area', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxurious%20hotel%20suite%20with%20separate%20living%20area%20and%20bedroom&image_size=landscape_4_3'),
+('room7', 'hotel1', '203', 2, 'Single', 100.0, 1, 'Wi-Fi, TV, Air Conditioning, Mini Bar', 'Comfortable single room with all basic amenities', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20single%20hotel%20room%20with%20comfortable%20bed%20and%20minimalist%20design&image_size=landscape_4_3'),
+('room8', 'hotel1', '204', 2, 'Double', 150.0, 2, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk', 'Spacious double room with comfortable beds', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spacious%20double%20hotel%20room%20with%20two%20beds%20and%20modern%20furniture&image_size=landscape_4_3'),
+('room9', 'hotel1', '301', 3, 'Suite', 250.0, 4, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk, Living Area', 'Luxurious suite with separate living area', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxurious%20hotel%20suite%20with%20separate%20living%20area%20and%20bedroom&image_size=landscape_4_3'),
+('room10', 'hotel1', '302', 3, 'Single', 100.0, 1, 'Wi-Fi, TV, Air Conditioning, Mini Bar', 'Comfortable single room with all basic amenities', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20single%20hotel%20room%20with%20comfortable%20bed%20and%20minimalist%20design&image_size=landscape_4_3'),
+('room11', 'hotel1', '303', 3, 'Double', 150.0, 2, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk', 'Spacious double room with comfortable beds', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spacious%20double%20hotel%20room%20with%20two%20beds%20and%20modern%20furniture&image_size=landscape_4_3'),
+('room12', 'hotel1', '304', 3, 'Suite', 250.0, 4, 'Wi-Fi, TV, Air Conditioning, Mini Bar, Work Desk, Living Area', 'Luxurious suite with separate living area', 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxurious%20hotel%20suite%20with%20separate%20living%20area%20and%20bedroom&image_size=landscape_4_3');
